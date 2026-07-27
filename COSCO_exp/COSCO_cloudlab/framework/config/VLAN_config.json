@@ -1,0 +1,60 @@
+{
+	"database" : {
+		"ip": "127.0.0.1",
+		"port":8086},
+	"vlan" : {
+		"uname" : "root",
+		"servers" : [
+			{
+				"ip" : "10.10.1.2",
+				"cpu" : 16,
+				"powermodel": "PMclr320"
+			},
+			{
+				"ip" : "10.10.1.3",
+				"cpu" : 16,
+				"powermodel": "PMclr320"
+			},
+			{
+				"ip" : "10.10.1.4",
+				"cpu" : 16,
+				"powermodel": "PMclr320"
+			},
+			{
+				"ip" : "10.10.1.5",
+				"cpu" : 16,
+				"powermodel": "PMclr320"
+			},
+			{
+				"ip" : "10.10.1.6",
+				"cpu" : 16,
+				"powermodel": "PMclr320"
+			},
+			{
+				"ip" : "10.10.1.7",
+				"cpu" : 16,
+				"powermodel": "PMclr320"
+			},
+			{
+				"ip" : "10.10.1.8",
+				"cpu" : 32,
+				"powermodel": "PMclc6220"
+			},
+			{
+				"ip" : "10.10.1.9",
+				"cpu" : 32,
+				"powermodel": "PMclc6220"
+			},
+			{
+				"ip" : "10.10.1.10",
+				"cpu" : 32,
+				"powermodel": "PMclc6220"
+			},
+			{
+				"ip" : "10.10.1.11",
+				"cpu" : 32,
+				"powermodel": "PMclc6220"
+			}
+		]
+	}
+}
